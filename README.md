@@ -106,4 +106,4 @@ The dashboard enables healthcare administrators and management teams to:
 ### Connect With Me
 
 🔗 LinkedIn  
-https://www.linkedin.com/in/teja-vardhan-reddy-kamireddy-2869a3359
+https://www.linkedin.com/in/teja-varedhan-reddy-kamireddy-2869a3359/
